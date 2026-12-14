@@ -93,13 +93,13 @@ pharma-supply-chain-audit/
 ### Local Environment
 
 ```bash
-git clone [https://github.com/Fer-Ramirez/pharma-supply-chain-audit](https://github.com/Fer-Ramirez/pharma-supply-chain-audit)
+git clone https://github.com/Fer-Ramirez/pharma-supply-chain-audit.git
 cd pharma-supply-chain-audit
 pip install pandas numpy matplotlib seaborn scikit-learn
 jupyter notebook
 ```
 
-> **Note:** The notebook loads the SCMS Delivery History CSV from a local directory. Ensure the source file referenced in `Data/dataset_link.txt` is placed in the working directory before executing.
+> **Note:** The source dataset is already included inside `Data/SCMS_Delivery_History_Dataset.csv`, so the notebook can be executed directly without external downloads.
 
 ---
 
